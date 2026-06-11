@@ -1,0 +1,10 @@
+export { runAnalyze, normalizeLanguage, languageDirective } from "./orchestrator.js";
+export { runUpdate } from "./update.js";
+export { mergeGraphs, isTestPath } from "./merge-graphs.js";
+export { validateGraph, applyAutomatedFixes } from "./validate-graph.js";
+export { computeBatches } from "./compute-batches.js";
+export { scanFiles, loadIgnoreFilter } from "./scan-project.js";
+export { extractImportMap } from "./extract-import-map.js";
+export { computeArchitectureSignals, normalizeLayers } from "./architecture-signals.js";
+export { computeTourSignals, normalizeTour } from "./tour-signals.js";
+export { LLMClient, type LLMLike } from "./llm/client.js";

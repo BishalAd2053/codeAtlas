@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+:root {
+  --ca-bg: #0a0a0a;
+  --ca-panel: #131313;
+  --ca-border: #262626;
+  --ca-accent: #d4a574;
+  --ca-text: #e8e6e3;
+  --ca-muted: #8a877f;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background: var(--ca-bg);
+  color: var(--ca-text);
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+h1, h2, h3, .display {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.react-flow__attribution { display: none; }
+.react-flow { background: var(--ca-bg); }

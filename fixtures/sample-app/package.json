@@ -1,0 +1,12 @@
+{
+  "name": "sample-app",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A tiny sample REST API for CodeAtlas integration tests",
+  "dependencies": {
+    "express": "^4.19.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}
